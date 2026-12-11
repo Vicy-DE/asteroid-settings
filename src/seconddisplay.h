@@ -33,6 +33,8 @@ class SecondDisplay : public QObject
     Q_PROPERTY(bool hasAodOffload READ hasAodOffload NOTIFY capabilitiesChanged)
     Q_PROPERTY(bool aodOffloadEnabled READ aodOffloadEnabled WRITE setAodOffloadEnabled NOTIFY aodOffloadEnabledChanged)
     Q_PROPERTY(bool enteringTimepieceMode READ enteringTimepieceMode NOTIFY enteringTimepieceModeChanged)
+    // The co-processor stays set up for timepiece mode until the watch restarts.
+    Q_PROPERTY(bool timepiecePrepared READ timepiecePrepared NOTIFY timepiecePreparedChanged)
 
 public:
     explicit SecondDisplay(QObject *parent = nullptr);
@@ -43,6 +45,7 @@ public:
     bool aodOffloadEnabled() const;
     void setAodOffloadEnabled(bool enabled);
     bool enteringTimepieceMode() const;
+    bool timepiecePrepared() const;
 
     // Hands the clock to the co-processor and powers the watch off.
     Q_INVOKABLE void enterTimepieceMode();
@@ -52,6 +55,7 @@ signals:
     void capabilitiesChanged();
     void aodOffloadEnabledChanged();
     void enteringTimepieceModeChanged();
+    void timepiecePreparedChanged();
     void timepieceModeFailed();
 
 private slots:

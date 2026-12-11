@@ -48,11 +48,14 @@ Item {
         text: secondDisplay.enteringTimepieceMode
               //% "Preparing timepiece mode. The watch powers off in a moment."
               ? qsTrId("id-timepiece-preparing")
+              : secondDisplay.timepiecePrepared
+              //% "The co-processor is set up for timepiece mode until the watch restarts. Restart the watch to use timepiece mode or the low-power AOD again."
+              ? qsTrId("id-timepiece-restart")
               : root.failed
-                //% "Timepiece mode could not be started."
-                ? qsTrId("id-timepiece-failed")
-                //% "AsteroidOS powers off and the watch only shows the time. Hold the power button to start AsteroidOS again."
-                : qsTrId("id-timepiece-description")
+              //% "Timepiece mode could not be started."
+              ? qsTrId("id-timepiece-failed")
+              //% "AsteroidOS powers off and the watch only shows the time. Hold the power button to start AsteroidOS again."
+              : qsTrId("id-timepiece-description")
     }
 
     IconButton {
@@ -64,6 +67,7 @@ Item {
             bottomMargin: Dims.iconButtonMargin
         }
         enabled: secondDisplay.hasTimepieceMode && !secondDisplay.enteringTimepieceMode
+                 && !secondDisplay.timepiecePrepared
         opacity: enabled ? 1.0 : 0.4
         onClicked: {
             root.failed = false

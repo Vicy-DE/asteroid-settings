@@ -76,6 +76,7 @@ void SecondDisplay::setAvailable(bool available)
     emit availableChanged();
     emit capabilitiesChanged();
     emit aodOffloadEnabledChanged();
+    emit timepiecePreparedChanged();
 }
 
 void SecondDisplay::updateDisplay(const QVariantMap &properties)
@@ -84,11 +85,15 @@ void SecondDisplay::updateDisplay(const QVariantMap &properties)
         && properties.value("Capabilities") != m_display.value("Capabilities");
     const bool aodOffloadChanged = properties.contains("AodOffloadEnabled")
         && properties.value("AodOffloadEnabled") != m_display.value("AodOffloadEnabled");
+    const bool timepiecePreparedChanged = properties.contains("TimepiecePrepared")
+        && properties.value("TimepiecePrepared") != m_display.value("TimepiecePrepared");
     m_display.insert(properties);
     if (capabilitiesChanged)
         emit this->capabilitiesChanged();
     if (aodOffloadChanged)
         emit aodOffloadEnabledChanged();
+    if (timepiecePreparedChanged)
+        emit this->timepiecePreparedChanged();
 }
 
 void SecondDisplay::onDisplayPropertiesChanged(const QString &interface, const QVariantMap &changed,
@@ -140,6 +145,11 @@ void SecondDisplay::setAodOffloadEnabled(bool enabled)
     });
 }
 
+bool SecondDisplay::timepiecePrepared() const
+{
+    return m_display.value("TimepiecePrepared").toBool();
+}
+
 bool SecondDisplay::enteringTimepieceMode() const
 {
     return m_enteringTimepieceMode;
@@ -155,7 +165,7 @@ void SecondDisplay::setEnteringTimepieceMode(bool entering)
 
 void SecondDisplay::enterTimepieceMode()
 {
-    if (m_enteringTimepieceMode || !hasTimepieceMode())
+    if (m_enteringTimepieceMode || !hasTimepieceMode() || timepiecePrepared())
         return;
     QDBusMessage message = QDBusMessage::createMethodCall(Service, DisplayPath, DisplayInterface, "EnterTimepieceMode");
     message << true;
