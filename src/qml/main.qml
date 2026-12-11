@@ -56,6 +56,7 @@ Application {
     Component { id: launcherLayer;              LauncherPage   { } }
     Component { id: usbLayer;                   USBPage        { } }
     Component { id: powerLayer;                 PowerPage      { } }
+    Component { id: timepieceLayer;             TimepiecePage  { } }
     Component { id: aboutLayer;                 AboutPage      { } }
 
     TiltToWake { id: tiltToWake }

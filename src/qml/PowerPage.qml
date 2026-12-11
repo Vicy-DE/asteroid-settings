@@ -35,6 +35,9 @@ Item {
         ListElement { text: qsTrId("id-reboot-page"); icon: "ios-sync"; action: function() { login1DBus.reboot("") } }
         //% "Bootloader"
         ListElement { text: qsTrId("id-reboot-bootloader-page"); icon: "ios-bootloader-outline"; action: function() { login1DBus.reboot("bootloader") } }
+        // Powers AsteroidOS off, so it asks on a page of its own instead of the remorse timer
+        //% "Timepiece"
+        ListElement { text: qsTrId("id-timepiece"); icon: "ios-watch"; available: function() { return secondDisplay.hasTimepieceMode }; opensPage: true; action: function() { layerStack.push(timepieceLayer) } }
     }
 
     ListView {
@@ -50,8 +53,14 @@ Item {
         delegate: ListItem {
             title: text
             iconName: icon
+            visible: !model.available || model.available()
+            height: visible ? Dims.h(21) : 0
             HighlightBar {
                 onClicked: {
+                    if (model.opensPage) {
+                        action()
+                        return
+                    }
                     pendingAction = action
                     remorse.action = text
                     remorse.start()
