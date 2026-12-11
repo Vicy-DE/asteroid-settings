@@ -493,6 +493,32 @@
         <source>Remove</source>
         <translation>Suprimir</translation>
     </message>
+    <message id="id-aod-offload">
+        <location filename="../src/qml/DisplayPage.qml" line="173"/>
+        <source>Low-power AOD</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-timepiece">
+        <location filename="../src/qml/PowerPage.qml" line="40"/>
+        <location filename="../src/qml/TimepiecePage.qml" line="76"/>
+        <source>Timepiece</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-timepiece-preparing">
+        <location filename="../src/qml/TimepiecePage.qml" line="50"/>
+        <source>Preparing timepiece mode. The watch powers off in a moment.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-timepiece-failed">
+        <location filename="../src/qml/TimepiecePage.qml" line="53"/>
+        <source>Timepiece mode could not be started.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-timepiece-description">
+        <location filename="../src/qml/TimepiecePage.qml" line="55"/>
+        <source>AsteroidOS powers off and the watch only shows the time. Hold the power button to start AsteroidOS again.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>AboutPage</name>
