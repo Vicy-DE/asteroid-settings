@@ -163,6 +163,25 @@ Item {
                 visible: alwaysOnDisplay.value
             }
 
+            // Lets the co-processor draw a simple clock while the screen is
+            // off, so the watch no longer wakes up every minute to draw it.
+            LabeledSwitch {
+                height: rowHeight
+                width: parent.width
+                visible: alwaysOnDisplay.value && secondDisplay.hasAodOffload
+                //% "Low-power AOD"
+                text: qsTrId("id-aod-offload")
+                checked: secondDisplay.aodOffloadEnabled
+                onCheckedChanged: {
+                    if (secondDisplay.aodOffloadEnabled !== checked)
+                        secondDisplay.aodOffloadEnabled = checked
+                }
+            }
+
+            RowSeparator {
+                visible: alwaysOnDisplay.value && secondDisplay.hasAodOffload
+            }
+
             OptionCycler {
                 height: rowHeight
                 width: parent.width
