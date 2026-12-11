@@ -205,5 +205,10 @@
         <source>AsteroidOS powers off and the watch only shows the time. Hold the power button to start AsteroidOS again.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message id="id-timepiece-restart">
+        <location filename="../src/qml/TimepiecePage.qml" line="53"/>
+        <source>The co-processor is set up for timepiece mode until the watch restarts. Restart the watch to use timepiece mode or the low-power AOD again.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 </TS>
