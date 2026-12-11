@@ -59,6 +59,7 @@ Application {
     Component { id: aboutLayer;                 AboutPage      { } }
 
     TiltToWake { id: tiltToWake }
+    SecondDisplay { id: secondDisplay }
 
     LayerStack {
         id: layerStack

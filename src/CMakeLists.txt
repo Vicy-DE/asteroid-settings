@@ -12,6 +12,7 @@ qt_add_dbus_interfaces(
 set(
 	SRC
 	main.cpp
+	seconddisplay.cpp
 	sysinfo.cpp
 	taptowake.cpp
 	tilttowake.cpp
@@ -26,6 +27,7 @@ set(
 )
 set(
 	HEADERS
+	seconddisplay.h
 	sysinfo.h
 	taptowake.h
 	tilttowake.h
