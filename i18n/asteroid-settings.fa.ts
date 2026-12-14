@@ -4,24 +4,106 @@
 <context>
     <name></name>
     <message id="id-bluetooth-on">
-        <location filename="../src/qml/BluetoothPage.qml" line="30"/>
+        <location filename="../src/qml/BluetoothPage.qml" line="140"/>
         <source>Bluetooth on</source>
         <translation>بلوتوث روشن</translation>
     </message>
     <message id="id-bluetooth-off">
-        <location filename="../src/qml/BluetoothPage.qml" line="32"/>
+        <location filename="../src/qml/BluetoothPage.qml" line="142"/>
         <source>Bluetooth off</source>
         <translation>بلوتوث خاموش</translation>
     </message>
     <message id="id-connected">
-        <location filename="../src/qml/BluetoothPage.qml" line="34"/>
+        <location filename="../src/qml/BluetoothPage.qml" line="66"/>
+        <location filename="../src/qml/BluetoothPage.qml" line="146"/>
         <source>Connected</source>
         <translation>وصل شده</translation>
     </message>
+    <message id="id-bt-pair-failed">
+        <location filename="../src/qml/BluetoothPage.qml" line="46"/>
+        <source>Couldn&apos;t pair</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-connect-failed">
+        <location filename="../src/qml/BluetoothPage.qml" line="48"/>
+        <source>Couldn&apos;t connect</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-disconnect-failed">
+        <location filename="../src/qml/BluetoothPage.qml" line="50"/>
+        <source>Couldn&apos;t disconnect</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-forget-failed">
+        <location filename="../src/qml/BluetoothPage.qml" line="52"/>
+        <source>Couldn&apos;t forget</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-pairing">
+        <location filename="../src/qml/BluetoothPage.qml" line="56"/>
+        <source>Pairing…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-connecting">
+        <location filename="../src/qml/BluetoothPage.qml" line="58"/>
+        <source>Connecting…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-disconnecting">
+        <location filename="../src/qml/BluetoothPage.qml" line="60"/>
+        <source>Disconnecting…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-audio-connected">
+        <location filename="../src/qml/BluetoothPage.qml" line="64"/>
+        <source>Audio connected</source>
+        <translation type="unfinished"></translation>
+    </message>
     <message id="id-disconnected">
-        <location filename="../src/qml/BluetoothPage.qml" line="36"/>
+        <location filename="../src/qml/BluetoothPage.qml" line="70"/>
+        <location filename="../src/qml/BluetoothPage.qml" line="148"/>
         <source>Not connected</source>
         <translation>وصل نشده</translation>
+    </message>
+    <message id="id-bt-tap-to-pair">
+        <location filename="../src/qml/BluetoothPage.qml" line="72"/>
+        <source>Tap to pair</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-audio-device">
+        <location filename="../src/qml/BluetoothPage.qml" line="144"/>
+        <source>Audio: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-searching">
+        <location filename="../src/qml/BluetoothPage.qml" line="191"/>
+        <source>Searching…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-search-failed">
+        <location filename="../src/qml/BluetoothPage.qml" line="193"/>
+        <source>Couldn&apos;t search</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-search">
+        <location filename="../src/qml/BluetoothPage.qml" line="195"/>
+        <source>Search for devices</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-paired-devices">
+        <location filename="../src/qml/BluetoothPage.qml" line="211"/>
+        <source>Paired devices</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-nearby-devices">
+        <location filename="../src/qml/BluetoothPage.qml" line="213"/>
+        <source>Nearby devices</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-no-devices">
+        <location filename="../src/qml/BluetoothPage.qml" line="277"/>
+        <source>No devices found</source>
+        <translation type="unfinished"></translation>
     </message>
     <message id="id-sound-percentage">
         <location filename="../src/qml/SoundPage.qml" line="73"/>
@@ -55,31 +137,31 @@
         <translation>استفاده از فارنهایت:</translation>
     </message>
     <message id="id-time-page">
-        <location filename="../src/qml/main.qml" line="129"/>
+        <location filename="../src/qml/main.qml" line="131"/>
         <location filename="../src/qml/TimePage.qml" line="109"/>
         <source>Time</source>
         <translation>زمان</translation>
     </message>
     <message id="id-date-page">
         <location filename="../src/qml/DatePage.qml" line="98"/>
-        <location filename="../src/qml/main.qml" line="135"/>
+        <location filename="../src/qml/main.qml" line="137"/>
         <source>Date</source>
         <translation>تاریخ</translation>
     </message>
     <message id="id-language-page">
         <location filename="../src/qml/LanguagePage.qml" line="61"/>
-        <location filename="../src/qml/main.qml" line="147"/>
+        <location filename="../src/qml/main.qml" line="149"/>
         <source>Language</source>
         <translation>زبان</translation>
     </message>
     <message id="id-bluetooth-page">
-        <location filename="../src/qml/main.qml" line="159"/>
+        <location filename="../src/qml/main.qml" line="161"/>
         <source>Bluetooth</source>
         <translation>بلوتوث</translation>
     </message>
     <message id="id-display-page">
-        <location filename="../src/qml/DisplayPage.qml" line="216"/>
-        <location filename="../src/qml/main.qml" line="86"/>
+        <location filename="../src/qml/DisplayPage.qml" line="226"/>
+        <location filename="../src/qml/main.qml" line="88"/>
         <source>Display</source>
         <translation>صفحهٔ نمایش</translation>
     </message>
@@ -125,78 +207,78 @@
         <translation type="unfinished"></translation>
     </message>
     <message id="id-burn-in-protection">
-        <location filename="../src/qml/DisplayPage.qml" line="180"/>
+        <location filename="../src/qml/DisplayPage.qml" line="190"/>
         <source>Burn-in Protection</source>
         <oldsource>Burn in protection</oldsource>
         <translation>محافظت از سوختن</translation>
     </message>
     <message id="id-tilt-to-wake">
-        <location filename="../src/qml/DisplayPage.qml" line="194"/>
+        <location filename="../src/qml/DisplayPage.qml" line="204"/>
         <source>Tilt-to-wake</source>
         <translation>چرخاندن برای بیداری</translation>
     </message>
     <message id="id-tap-to-wake">
-        <location filename="../src/qml/DisplayPage.qml" line="205"/>
+        <location filename="../src/qml/DisplayPage.qml" line="215"/>
         <source>Tap-to-wake</source>
         <translation>ضربه برای بیداری</translation>
     </message>
     <message id="id-timezone-page">
-        <location filename="../src/qml/main.qml" line="153"/>
+        <location filename="../src/qml/main.qml" line="155"/>
         <location filename="../src/qml/TimezonePage.qml" line="154"/>
         <source>Time zone</source>
         <translation>ناحیهٔ زمانی</translation>
     </message>
     <message id="id-sound-page">
-        <location filename="../src/qml/main.qml" line="104"/>
+        <location filename="../src/qml/main.qml" line="106"/>
         <source>Sound</source>
         <translation>صدا</translation>
     </message>
     <message id="id-nightstand-page">
-        <location filename="../src/qml/main.qml" line="92"/>
+        <location filename="../src/qml/main.qml" line="94"/>
         <location filename="../src/qml/NightstandPage.qml" line="196"/>
         <source>Nightstand</source>
         <translation>پایهٔ شبانه</translation>
     </message>
     <message id="id-units-page">
-        <location filename="../src/qml/main.qml" line="141"/>
+        <location filename="../src/qml/main.qml" line="143"/>
         <location filename="../src/qml/UnitsPage.qml" line="67"/>
         <source>Units</source>
         <translation>واحدها</translation>
     </message>
     <message id="id-wallpaper-page">
-        <location filename="../src/qml/main.qml" line="111"/>
+        <location filename="../src/qml/main.qml" line="113"/>
         <source>Wallpaper</source>
         <translation>کاغذدیواری</translation>
     </message>
     <message id="id-watchface-page">
-        <location filename="../src/qml/main.qml" line="117"/>
+        <location filename="../src/qml/main.qml" line="119"/>
         <source>Watchface</source>
         <translation>صفحهٔ ساعت</translation>
     </message>
     <message id="id-launcher-page">
-        <location filename="../src/qml/main.qml" line="123"/>
+        <location filename="../src/qml/main.qml" line="125"/>
         <source>Launcher</source>
         <translation>اجراگر</translation>
     </message>
     <message id="id-quickpanel-page">
-        <location filename="../src/qml/main.qml" line="98"/>
+        <location filename="../src/qml/main.qml" line="100"/>
         <source>Quick Panel</source>
         <translation>تنظیمات سریع</translation>
     </message>
     <message id="id-wifi-page">
-        <location filename="../src/qml/main.qml" line="165"/>
+        <location filename="../src/qml/main.qml" line="167"/>
         <source>WiFi</source>
         <translation>وای‌فای</translation>
     </message>
     <message id="id-usb-page">
-        <location filename="../src/qml/main.qml" line="172"/>
+        <location filename="../src/qml/main.qml" line="174"/>
         <location filename="../src/qml/USBPage.qml" line="90"/>
         <source>USB</source>
         <translation>یواِس‌بی</translation>
     </message>
     <message id="id-power-page">
-        <location filename="../src/qml/main.qml" line="178"/>
-        <location filename="../src/qml/PowerPage.qml" line="98"/>
+        <location filename="../src/qml/main.qml" line="180"/>
+        <location filename="../src/qml/PowerPage.qml" line="94"/>
         <source>Power</source>
         <translation>نیرو</translation>
     </message>
@@ -217,13 +299,13 @@
         <translation>بارکنندهٔ راه‌انداز</translation>
     </message>
     <message id="id-tap-to-cancel">
-        <location filename="../src/qml/PowerPage.qml" line="67"/>
+        <location filename="../src/qml/PowerPage.qml" line="76"/>
         <location filename="../src/qml/WatchfaceSettingsContainer.qml" line="176"/>
         <source>Tap to cancel</source>
         <translation>زدن برای لغو</translation>
     </message>
     <message id="id-about-page">
-        <location filename="../src/qml/main.qml" line="184"/>
+        <location filename="../src/qml/main.qml" line="186"/>
         <source>About</source>
         <translation>درباره</translation>
     </message>
@@ -500,7 +582,7 @@
     </message>
     <message id="id-timepiece">
         <location filename="../src/qml/PowerPage.qml" line="40"/>
-        <location filename="../src/qml/TimepiecePage.qml" line="76"/>
+        <location filename="../src/qml/TimepiecePage.qml" line="80"/>
         <source>Timepiece</source>
         <translation type="unfinished"></translation>
     </message>
@@ -510,18 +592,44 @@
         <translation type="unfinished"></translation>
     </message>
     <message id="id-timepiece-failed">
-        <location filename="../src/qml/TimepiecePage.qml" line="53"/>
+        <location filename="../src/qml/TimepiecePage.qml" line="56"/>
         <source>Timepiece mode could not be started.</source>
         <translation type="unfinished"></translation>
     </message>
     <message id="id-timepiece-description">
-        <location filename="../src/qml/TimepiecePage.qml" line="55"/>
+        <location filename="../src/qml/TimepiecePage.qml" line="58"/>
         <source>AsteroidOS powers off and the watch only shows the time. Hold the power button to start AsteroidOS again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message id="id-timepiece-restart">
         <location filename="../src/qml/TimepiecePage.qml" line="53"/>
         <source>The co-processor is set up for timepiece mode until the watch restarts. Restart the watch to use timepiece mode or the low-power AOD again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-connect-audio">
+        <location filename="../src/qml/BluetoothDevicePage.qml" line="81"/>
+        <source>Connect audio</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-connect">
+        <location filename="../src/qml/BluetoothDevicePage.qml" line="83"/>
+        <source>Connect</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-disconnect">
+        <location filename="../src/qml/BluetoothDevicePage.qml" line="96"/>
+        <source>Disconnect</source>
+        <translation type="unfinished">قطع</translation>
+    </message>
+    <message id="id-bt-forget">
+        <location filename="../src/qml/BluetoothDevicePage.qml" line="107"/>
+        <location filename="../src/qml/BluetoothDevicePage.qml" line="131"/>
+        <source>Forget</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message id="id-bt-forget-confirm">
+        <location filename="../src/qml/BluetoothDevicePage.qml" line="150"/>
+        <source>Forget %1? It has to be paired again before it can connect.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
