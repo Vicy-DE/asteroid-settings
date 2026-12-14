@@ -30,6 +30,12 @@ ecm_find_qmlmodule(org.asteroid.settings 1.0)
 
 add_subdirectory(src)
 
+option(BUILD_TESTS "Build the unit tests" OFF)
+if(BUILD_TESTS)
+	enable_testing()
+	add_subdirectory(tests)
+endif()
+
 configure_file(
 	${CMAKE_CURRENT_SOURCE_DIR}/asteroid-settings.in
 	${CMAKE_BINARY_DIR}/asteroid-settings
