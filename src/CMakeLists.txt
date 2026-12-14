@@ -12,6 +12,7 @@ qt_add_dbus_interfaces(
 set(
 	SRC
 	main.cpp
+	bluetoothdevicemodel.cpp
 	seconddisplay.cpp
 	sysinfo.cpp
 	taptowake.cpp
@@ -27,6 +28,7 @@ set(
 )
 set(
 	HEADERS
+	bluetoothdevicemodel.h
 	seconddisplay.h
 	sysinfo.h
 	taptowake.h

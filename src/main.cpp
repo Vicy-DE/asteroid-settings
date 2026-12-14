@@ -23,6 +23,7 @@
 
 #include <asteroidapp.h>
 
+#include "bluetoothdevicemodel.h"
 #include "volumecontrol.h"
 #include "tilttowake.h"
 #include "taptowake.h"
@@ -42,6 +43,9 @@ int main(int argc, char *argv[])
     qmlRegisterType<TapToWake>("org.asteroid.settings", 1, 0, "TapToWake");
     qmlRegisterType<SysInfo>("org.asteroid.settings", 1, 0, "SysInfo");
     qmlRegisterType<SecondDisplay>("org.asteroid.settings", 1, 0, "SecondDisplay");
+    qmlRegisterType<BluetoothDeviceModel>("org.asteroid.settings", 1, 0, "BluetoothDeviceModel");
+    qmlRegisterUncreatableType<BluetoothDevice>("org.asteroid.settings", 1, 0, "BluetoothDevice",
+                                                QStringLiteral("Devices come from BluetoothDeviceModel"));
     // Singletons: one store backend for the whole app. A creatable type would
     // construct a full backend (watchers, network manager, directory scans)
     // per page that declares one — three pages do — and again on every page
