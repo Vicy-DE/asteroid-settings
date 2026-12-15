@@ -28,10 +28,10 @@ Item {
     VolumeControl { id: volumeControl }
 
     ConfigurationValue {
-        id: preMuteLevel
+        id: notificationSounds
 
-        key: "/desktop/asteroid/pre-mute-level"
-        defaultValue: 80
+        key: "/desktop/asteroid/notification-sounds"
+        defaultValue: true
     }
 
     Rectangle {
@@ -40,7 +40,7 @@ Item {
         anchors.verticalCenterOffset: -Dims.h(24)
         color: "black"
         radius: width/2
-        opacity: preMuteLevel.value > 0 ? 0.2 : 0.4
+        opacity: notificationSounds.value ? 0.4 : 0.2
         width: Dims.w(27)
         height: width
 
@@ -48,14 +48,15 @@ Item {
             id: muteButton
 
             anchors.fill: parent
-            onClicked: [ volumeControl.volume, preMuteLevel.value ] = [ preMuteLevel.value, volumeControl.volume ]
+            // Mutes notification sounds only, music keeps its volume.
+            onClicked: notificationSounds.value = !notificationSounds.value
         }
     }
 
     Icon {
         anchors.fill: soundBackground
         anchors.margins: Dims.l(3)
-        name: preMuteLevel.value > 0 ? "ios-sound-indicator-mute" :
+        name: !notificationSounds.value ? "ios-sound-indicator-mute" :
               volumeControl.volume > "70" ? "ios-sound-indicator-high" :
               volumeControl.volume > "30" ? "ios-sound-indicator-mid" :
               volumeControl.volume > "0" ? "ios-sound-indicator-low" : "ios-sound-indicator-off"
@@ -84,15 +85,14 @@ Item {
             height: Dims.h(25)
             stepSize: 10
             property bool initialized: false
-            valueLabelVisible: preMuteLevel.value == 0
             onValueChanged: {
                 if (initialized) {
-                    [ volumeControl.volume, preMuteLevel.value ] = [ value, 0 ]
+                    volumeControl.volume = value
                 } else {
                     initialized = true
                 }
             }
-            Component.onCompleted: value = Math.max(volumeControl.volume, preMuteLevel.value)
+            Component.onCompleted: value = volumeControl.volume
         }
     }
 }
