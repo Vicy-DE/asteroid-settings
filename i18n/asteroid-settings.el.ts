@@ -106,7 +106,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message id="id-sound-percentage">
-        <location filename="../src/qml/SoundPage.qml" line="73"/>
+        <location filename="../src/qml/SoundPage.qml" line="74"/>
         <source>Volume</source>
         <oldsource>Volume %1%</oldsource>
         <translation>Ένταση ήχου</translation>
@@ -202,39 +202,44 @@
         <translation>Μόνο φόρτιση</translation>
     </message>
     <message id="id-display-page">
-        <location filename="../src/qml/DisplayPage.qml" line="226"/>
+        <location filename="../src/qml/DisplayPage.qml" line="250"/>
         <location filename="../src/qml/main.qml" line="88"/>
         <source>Display</source>
         <translation>Απεικόνιση</translation>
     </message>
     <message id="id-brightness">
-        <location filename="../src/qml/DisplayPage.qml" line="87"/>
+        <location filename="../src/qml/DisplayPage.qml" line="93"/>
         <source>Brightness</source>
         <translation>Φωτεινότητα</translation>
     </message>
     <message id="id-always-on-display">
-        <location filename="../src/qml/DisplayPage.qml" line="120"/>
+        <location filename="../src/qml/DisplayPage.qml" line="126"/>
         <location filename="../src/qml/NightstandPage.qml" line="151"/>
         <source>Always on Display</source>
         <translation>Πάντα στην οθόνη</translation>
     </message>
     <message id="id-always-on-brightness">
-        <location filename="../src/qml/DisplayPage.qml" line="141"/>
+        <location filename="../src/qml/DisplayPage.qml" line="147"/>
         <source>Always on brightness</source>
         <translation type="unfinished"></translation>
     </message>
+    <message id="id-aod-sleep">
+        <location filename="../src/qml/DisplayPage.qml" line="200"/>
+        <source>Off while sleeping</source>
+        <translation type="unfinished"></translation>
+    </message>
     <message id="id-tilt-to-wake">
-        <location filename="../src/qml/DisplayPage.qml" line="204"/>
+        <location filename="../src/qml/DisplayPage.qml" line="228"/>
         <source>Tilt-to-wake</source>
         <translation>Ενεργοποίηση με περιστροφή</translation>
     </message>
     <message id="id-tap-to-wake">
-        <location filename="../src/qml/DisplayPage.qml" line="215"/>
+        <location filename="../src/qml/DisplayPage.qml" line="239"/>
         <source>Tap-to-wake</source>
         <translation>Ενεργοποίηση με πάτημα</translation>
     </message>
     <message id="id-burn-in-protection">
-        <location filename="../src/qml/DisplayPage.qml" line="190"/>
+        <location filename="../src/qml/DisplayPage.qml" line="214"/>
         <source>Burn-in Protection</source>
         <oldsource>Burn in protection</oldsource>
         <translation type="unfinished">Προστασία από εγκαύματα</translation>
@@ -245,7 +250,7 @@
         <translation>Εκκινητής</translation>
     </message>
     <message id="id-automatic-brightness">
-        <location filename="../src/qml/DisplayPage.qml" line="109"/>
+        <location filename="../src/qml/DisplayPage.qml" line="115"/>
         <source>Automatic brightness</source>
         <translation>Αυτόματη φωτεινότητα</translation>
     </message>
@@ -575,7 +580,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message id="id-aod-offload">
-        <location filename="../src/qml/DisplayPage.qml" line="173"/>
+        <location filename="../src/qml/DisplayPage.qml" line="179"/>
         <source>Low-power AOD</source>
         <translation type="unfinished"></translation>
     </message>
