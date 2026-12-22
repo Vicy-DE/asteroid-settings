@@ -204,7 +204,7 @@
     <message id="id-always-on-brightness">
         <location filename="../src/qml/DisplayPage.qml" line="147"/>
         <source>Always on brightness</source>
-        <translation type="unfinished"></translation>
+        <translation>AOD-Helligkeit</translation>
     </message>
     <message id="id-aod-sleep">
         <location filename="../src/qml/DisplayPage.qml" line="200"/>
@@ -582,7 +582,7 @@
     <message id="id-aod-offload">
         <location filename="../src/qml/DisplayPage.qml" line="179"/>
         <source>Low-power AOD</source>
-        <translation type="unfinished"></translation>
+        <translation>Stromspar-AOD</translation>
     </message>
     <message id="id-timepiece">
         <location filename="../src/qml/PowerPage.qml" line="40"/>
