@@ -58,6 +58,12 @@ Item {
     }
 
     ConfigurationValue {
+        id: aodSleepDetection
+        key: "/org/asteroidos/settings/aod-sleep-detection"
+        defaultValue: false
+    }
+
+    ConfigurationValue {
         id: nightstandEnabled
         key: "/desktop/asteroid/nightstand/enabled"
         defaultValue: true
@@ -180,6 +186,24 @@ Item {
 
             RowSeparator {
                 visible: alwaysOnDisplay.value && secondDisplay.hasAodOffload
+            }
+
+            // The launcher detects from the movements of the wrist whether
+            // the wearer sleeps, and turns the always-on display off then.
+            // It cannot do so while the co-processor draws it.
+            LabeledSwitch {
+                id: aodSleepSwitch
+                height: rowHeight
+                width: parent.width
+                visible: alwaysOnDisplay.value && !(secondDisplay.hasAodOffload && secondDisplay.aodOffloadEnabled)
+                //% "Off while sleeping"
+                text: qsTrId("id-aod-sleep")
+                checked: aodSleepDetection.value
+                onCheckedChanged: aodSleepDetection.value = checked
+            }
+
+            RowSeparator {
+                visible: aodSleepSwitch.visible
             }
 
             OptionCycler {
