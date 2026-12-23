@@ -39,10 +39,13 @@ Item {
     readonly property var service: connector.service
     readonly property real rowHeight: Dims.h(25)
     readonly property real rowMargin: Dims.w(15)
-    // The names of the fields to fill in, in the order in which they are shown
+    // The names of the fields to fill in, in the order in which they are shown.
+    // An "alternate" field, such as WPS beside the passphrase, is not needed.
     readonly property var fieldNames: ["Name", "Identity", "Passphrase", "Username", "Password", "WPS"].filter(
             (name) => connector.fields[name] !== undefined
-                      && connector.fields[name]["Requirement"] !== "informational")
+                      && connector.fields[name]["Requirement"] !== "informational"
+                      && (connector.fields[name]["Requirement"] !== "alternate"
+                          || connector.fields["Passphrase"] === undefined))
 
     function fieldText(name) {
         var index = fieldNames.indexOf(name)
@@ -79,9 +82,16 @@ Item {
         connector.submit(reply)
     }
 
-    // The keyboard leaves room for one field with its label
-    function showField(field) {
-        flickable.contentY = Math.max(0, field.mapToItem(contentColumn, 0, 0).y - Dims.h(5))
+    // The keyboard leaves room for one field with its label: this one
+    property Item editedField: null
+
+    Binding {
+        // Follows the field, which moves when the texts above it change
+        target: flickable
+        property: "contentY"
+        value: dialogItem.editedField ? Math.max(0, dialogItem.editedField.y - Dims.h(5)) : 0
+        when: inputPanel.active
+        restoreMode: Binding.RestoreNone
     }
 
     WiFiConnector {
@@ -185,7 +195,7 @@ Item {
                     function edit() {
                         fieldInput.editor.forceActiveFocus()
                         Qt.inputMethod.show()
-                        dialogItem.showField(loginField)
+                        dialogItem.editedField = loginField
                     }
 
                     // Only hidden, so that the text is still there after an error
@@ -234,7 +244,7 @@ Item {
                             target: fieldInput.editor
                             function onActiveFocusChanged() {
                                 if (fieldInput.editor.activeFocus)
-                                    dialogItem.showField(loginField)
+                                    dialogItem.editedField = loginField
                             }
                         }
 
