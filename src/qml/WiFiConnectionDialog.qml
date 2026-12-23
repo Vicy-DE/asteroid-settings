@@ -103,13 +103,6 @@ Item {
 
     Component.onCompleted: if (connectNow) connector.connectService()
 
-    Rectangle {
-        anchors.fill: parent
-        color: "black"
-        opacity: inputPanel.active ? 1 : 0
-        Behavior on opacity { NumberAnimation { duration: 150 } }
-    }
-
     InputPanel {
         id: inputPanel
         z: 99
