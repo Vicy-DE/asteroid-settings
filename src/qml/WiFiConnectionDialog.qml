@@ -117,6 +117,8 @@ Item {
         anchors.left: parent.left
         anchors.right: parent.right
         anchors.bottom: parent.bottom
+        // The default keyboard of Qt is low and wide, the bottom of a round screen would cut it off
+        anchors.bottomMargin: height < dialogItem.height / 2 ? Dims.h(25) : 0
         externalLanguageSwitchEnabled: false
         onActiveChanged: if (!active) flickable.contentY = 0
     }
